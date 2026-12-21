@@ -1,6 +1,6 @@
 # Maintainer: Neuwj <neuwj@linuxmail.org>
 pkgname=ftr
-pkgver=1.0.0
+pkgver=2.0.0
 pkgrel=1
 pkgdesc="Generates a directory tree from the current folder and can copy the result to the clipboard"
 arch=('x86_64' 'i686' 'armv7h' 'aarch64')
