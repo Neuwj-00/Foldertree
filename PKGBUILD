@@ -9,7 +9,7 @@ license=('GPL3')
 depends=('xclip' 'wl-clipboard' 'gcc-libs')
 makedepends=('cargo')
 source=("Foldertree-$pkgver.tar.gz::https://github.com/Neuwj-00/Foldertree/archive/refs/tags/$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('c946b7311513ebbabfc8b8e4de62989beb0c31ac34e926049b3389c7a416d8de')
 
 build() {
   cd "Foldertree-$pkgver"
